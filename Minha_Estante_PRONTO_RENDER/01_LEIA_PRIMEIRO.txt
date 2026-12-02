@@ -1,2 +1,0 @@
-PUBLICAÇÃO NO RENDER: leia PUBLICAR_NO_RENDER.md.
-Este projeto precisa de Web Service Node e não Static Site.
